@@ -55,3 +55,12 @@ print(fruits)
 print(fruits_copy)
 print(id(fruits))
 print(id(fruits_copy))
+
+##################################################
+# einfacher filter
+values = [1, 2, 3, 4]
+filtered_values = []
+
+for i in values:
+    if i > 2:
+        filtered_values.append(i)
