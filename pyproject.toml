@@ -1,0 +1,20 @@
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+
+[tool.ruff.lint]
+select = [
+    "E",  # pycodestyle: Stilregeln
+    "F",  # Pyflakes: typische Programmierfehler
+    "I",  # isort: Importanweisungen sortieren
+]
+
+ignore = [
+    "RUF001",  # Unicode-Zeichen in Strings
+    "RUF002",  # Unicode-Zeichen in Docstrings
+    "RUF003",  # Unicode-Zeichen in Kommentaren
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
