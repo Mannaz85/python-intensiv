@@ -24,3 +24,11 @@ def add_software(software_liste: list, name: str) -> None:
 def delete_software(software_liste: list, name: str) -> None:
     """Lösche ein Produkt aus der Liste (remove)"""
     software_liste.remove(name)
+
+
+# der Name __name__ ist dynamisch.
+# wird ein Modul (aka Python-Datei importiert, ist der name
+# der DAteiname. Ansonsten ist der Name __main__)
+if __name__ == "__main__":
+    print("Hallo Welt")
+    print("Modulname:", __name__)

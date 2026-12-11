@@ -6,7 +6,6 @@ global: Alle Variablen außerhalb von Funktionen (und Klassen)
 lokal: Variablen bekannt innerhalb von Funktionen
 """
 
-import software_manager
 from software_manager import list_software
 
 # import random
@@ -27,11 +26,13 @@ def main():
     software = ["Excel", "Photoshop", "Word"]
 
     list_software(software)
-    software_manager.add_software(software, "Citrix")
-    software_manager.delete_software(software, name="Citrix")
-    software_manager.list_software(software)
+    # software_manager.add_software(software, "Citrix")
+    # software_manager.delete_software(software, name="Citrix")
+    # software_manager.list_software(software)
 
 
-main()
+#
+if __name__ == "__main__":
+    main()
 
 # python main.py

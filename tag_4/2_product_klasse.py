@@ -40,6 +40,10 @@ name, price, quantity = csv_string.split(",")  # Entpacken
 product_zahnspülung = Produkt(name, float(price), int(quantity))
 total_price = product_zahnspülung.total_price()
 
+print(product_zahnspülung)
+
+d = {"a": 3}
+print(d)  # hier wird die String-Repräsentation
 
 # Entpacken
 # a, b, c = [1, 2, 3]
