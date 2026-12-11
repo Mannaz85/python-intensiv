@@ -1,0 +1,6 @@
+id,name,price,stock,category,total,neu
+1,Laptop,1299.99,5,Elektronik,6499.95,False
+2,Monitor,249.99,12,Elektronik,2999.88,False
+3,Maus,29.99,50,Zubehör,1499.5,False
+4,Tastatur,79.99,20,Zubehör,1599.8,False
+5,Smartphone,899.99,8,Elektronik,7199.92,False
